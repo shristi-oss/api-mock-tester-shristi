@@ -1,0 +1,20 @@
+{
+  "name": "api-mock-tester-shristi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.1.0",
+    "jest": "^30.2.0",
+    "node-fetch": "^3.3.2",
+    "supertest": "^7.1.4"
+  }
+}
